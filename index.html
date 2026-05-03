@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SportyStyle</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>SportyStyle</h1>
+  <div id="user-info"></div>
+  <button onclick="login()">Iniciar sesión</button>
+  <button onclick="logout()">Cerrar sesión</button>
+</header>
+
+<main>
+
+<section id="productos">
+  <h2>Productos</h2>
+
+  <div class="producto">
+    <img src="img/camiseta.jpg">
+    <h3>Camiseta deportiva</h3>
+    <p>Transpirable y ligera</p>
+    <p>$20000</p>
+    <button onclick="agregarCarrito('Camiseta',20000)">Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/pantalon.jpg">
+    <h3>Pantalón deportivo</h3>
+    <p>Comodidad total</p>
+    <p>$30000</p>
+    <button onclick="agregarCarrito('Pantalón',30000)">Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <img src="img/accesorio.jpg">
+    <h3>Botella deportiva</h3>
+    <p>Ideal para hidratación</p>
+    <p>$10000</p>
+    <button onclick="agregarCarrito('Botella',10000)">Agregar al carrito</button>
+  </div>
+
+</section>
+
+<section id="carrito">
+  <h2>Carrito</h2>
+  <ul id="lista-carrito"></ul>
+  <p>Total: $<span id="total">0</span></p>
+</section>
+
+<section id="checkout">
+  <h2>Finalizar compra</h2>
+
+  <form id="formulario">
+    <input type="text" id="nombre" placeholder="Nombre completo" required>
+    <input type="text" id="direccion" placeholder="Dirección" required>
+    <input type="email" id="email" placeholder="Correo electrónico" required>
+    <input type="text" id="telefono" placeholder="Teléfono" required>
+    <button type="submit">Pagar</button>
+  </form>
+
+</section>
+
+<section id="confirmacion" style="display:none;">
+  <h2>¡Gracias por tu compra!</h2>
+  <div id="detalle"></div>
+</section>
+
+</main>
+
+<script src="https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js"></script>
+<script src="app.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>
